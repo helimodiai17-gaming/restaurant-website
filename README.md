@@ -2,6 +2,10 @@
 
 A responsive front-end concept for a Japanese fine-dining restaurant.
 
+## Live Demo
+
+[View the live website](https://heli-modi.github.io/restaurant-website/)
+
 ## Features
 
 - Responsive layout for desktop and mobile
